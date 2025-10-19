@@ -1,0 +1,23 @@
+:root {
+  --bg: #0a0f1e;
+  --neon-cyan: #29ffff;
+  --neon-magenta: #ff2bd6;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 70% 20%, rgba(41,255,255,0.12), transparent 60%),
+              radial-gradient(800px 400px at 30% 80%, rgba(255,43,214,0.08), transparent 60%),
+              var(--bg);
+  overflow: hidden;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
